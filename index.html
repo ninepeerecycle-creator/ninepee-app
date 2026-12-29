@@ -1,1 +1,51 @@
-
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NINEPEE APP</title>
+  <style>
+    body { font-family: sans-serif; margin: 0; background: linear-gradient(180deg, #e5d9f2 0%, #f5effc 100%); min-height: 100vh; color: #2d2438; }
+    .nav { display: flex; justify-content: center; gap: 20px; padding: 14px; background: rgba(255,255,255,0.6); font-size: 14px; font-weight: bold; }
+    .hero { text-align: center; padding: 30px 16px; }
+    .logo { width: 80px; height: 80px; background: #5b3df5; color: #fff; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 28px; font-weight: bold; margin-bottom: 12px; }
+    .badge { display: inline-block; background: #3b28cc; color: #fff; padding: 8px 18px; border-radius: 20px; font-size: 13px; text-decoration: none; margin-top: 8px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; max-width: 800px; margin: 0 auto; padding: 16px; }
+    .card { background: rgba(255,255,255,0.85); padding: 20px; border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); cursor: pointer; }
+    .card h3 { margin: 0 0 6px; color: #3b28cc; font-size: 16px; }
+    .card p { margin: 0; font-size: 13px; color: #666; }
+  </style>
+</head>
+<body>
+  <div class="nav">
+    <span>🏠 หน้าหลัก</span>
+    <span>📊 กิจกรรม</span>
+    <span>🔔 แจ้งเตือน</span>
+    <span>👤 โปรไฟล์</span>
+  </div>
+  <div class="hero">
+    <div class="logo">NP</div>
+    <h1 style="margin:0;">NINEPEE APP</h1>
+    <p style="margin:6px 0; color:#555;">ยินดีต้อนรับสู่เว็บแอปพลิเคชันของคุณ</p>
+    <a class="badge" href="#install" onclick="alert('กดเมนู ⋮ มุมขวาบนของเบราว์เซอร์ แล้วเลือก เพิ่มลงในหน้าจอหลัก เพื่อติดตั้งแอปครับ')">⬇ ติดตั้งแอป</a>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <h3>➕ เพิ่มข้อมูลในระบบ</h3>
+      <p>บันทึกข้อมูลสมาชิกและรายการใหม่</p>
+    </div>
+    <div class="card">
+      <h3>🔍 เข้าระบบ / ตรวจสอบข้อมูล</h3>
+      <p>ค้นหาและดูสถิติข้อมูลของตนเอง</p>
+    </div>
+    <div class="card">
+      <h3>👥 รายชื่อสมาชิก</h3>
+      <p>ดูรายชื่อสมาชิกทั้งหมดในระบบ</p>
+    </div>
+    <div class="card">
+      <h3>🖼️ แกลเลอรี & กิจกรรม</h3>
+      <p>ภาพบรรยากาศและตารางกิจกรรมล่าสุด</p>
+    </div>
+  </div>
+</body>
+</html>
